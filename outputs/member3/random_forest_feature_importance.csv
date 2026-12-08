@@ -1,0 +1,34 @@
+feature,importance,cumulative,original_feature,seed_min,seed_max
+num__supply_days,0.40531,0.40531,supply_days,0.40537,0.4245
+num__area,0.08013,0.48544,area,0.06962,0.08609
+num__household_members,0.06911,0.55455,household_members,0.06431,0.06956
+num__income_rank,0.04984,0.6044,income_rank,0.04627,0.05106
+num__expenditure_rank,0.04819,0.65259,expenditure_rank,0.04403,0.04817
+cat__district_East,0.03232,0.6849,district,0.02608,0.03126
+num__rent,0.02152,0.70643,rent,0.02057,0.02257
+bin__has_underground,0.01924,0.72567,has_underground,0.02125,0.02489
+cat__house_type_Single Storey House,0.01667,0.74234,house_type,0.01639,0.02059
+cat__district_Central,0.01609,0.75843,district,0.01424,0.01844
+bin__has_piped,0.01586,0.77429,has_piped,0.01326,0.01911
+cat__district_South,0.01578,0.79007,district,0.0181,0.02139
+cat__house_type_Apartment,0.01356,0.80363,house_type,0.01241,0.01406
+cat__house_type_Portion setup,0.01316,0.81679,house_type,0.01062,0.01423
+cat__education_Metric,0.01284,0.82963,education,0.01164,0.01635
+cat__education_Primary,0.01264,0.84227,education,0.01066,0.01375
+cat__fixed_timing_No,0.0125,0.85477,fixed_timing,0.01083,0.0142
+cat__house_type_Double Storey house,0.01236,0.86713,house_type,0.01011,0.01263
+cat__fixed_timing_Yes,0.01212,0.87925,fixed_timing,0.01175,0.01431
+cat__education_Secondary,0.01178,0.89103,education,0.01213,0.01317
+cat__fixed_timing_Not_Applicable,0.01174,0.90277,fixed_timing,0.01128,0.01653
+cat__district_Kemari,0.01072,0.91349,district,0.00854,0.01038
+cat__education_Illiteracy,0.01062,0.92411,education,0.00935,0.01214
+cat__education_Graduate,0.01034,0.93445,education,0.00958,0.01214
+cat__district_West,0.01009,0.94454,district,0.009,0.01114
+cat__education_Intermediate,0.00943,0.95398,education,0.0085,0.00949
+cat__entitlement_Owner,0.00906,0.96304,entitlement,0.00667,0.01006
+cat__house_type_One unit banglow,0.0086,0.97163,house_type,0.00768,0.01009
+cat__entitlement_Rented,0.00842,0.98005,entitlement,0.00781,0.00905
+cat__education_Post graduate,0.00816,0.98822,education,0.00605,0.00776
+bin__has_overhead,0.00681,0.99502,has_overhead,0.00653,0.00773
+cat__house_type_Other,0.00439,0.99941,house_type,0.00155,0.00335
+cat__education_Other,0.00059,1.0,education,0.00063,0.00116

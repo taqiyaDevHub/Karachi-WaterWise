@@ -1,0 +1,7 @@
+model,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std,stage,accuracy,precision,recall,f1,roc_auc
+LR  standard scaling,0.8453,0.0476,0.8872,0.0303,0.9063,0.0376,0.8965,0.0322,0.8946,0.0337,CV (train),,,,,
+LR  log + scaling,0.848,0.0496,0.8888,0.0297,0.9081,0.0408,0.8982,0.0337,0.8956,0.0317,CV (train),,,,,
+DT  standard scaling,0.832,0.0429,0.8784,0.0215,0.8973,0.0502,0.8871,0.0307,0.7717,0.044,CV (train),,,,,
+DT  log + scaling,0.8347,0.0422,0.879,0.0241,0.9009,0.0483,0.8892,0.03,0.7735,0.0469,CV (train),,,,,
+Logistic Regression,,,,,,,,,,,TEST,0.8936,0.9103,0.9496,0.9296,0.9145
+Decision Tree,,,,,,,,,,,TEST,0.8617,0.9669,0.8417,0.9,0.9209

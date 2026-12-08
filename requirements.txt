@@ -1,0 +1,7 @@
+# Pinned versions for the saved scikit-learn model artifacts.
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.2.6
+joblib==1.6.0
+scipy==1.18.1
+streamlit==1.67.0

@@ -1,0 +1,97 @@
+{
+  "column_order": [
+    "household_members",
+    "house_size",
+    "district",
+    "area_name",
+    "education",
+    "house_type",
+    "entitlement",
+    "rent",
+    "income_rank",
+    "expenditure_rank",
+    "has_piped",
+    "supply_days",
+    "fixed_timing",
+    "has_underground",
+    "has_overhead"
+  ],
+  "allowed_values": {
+    "district": [
+      "Central",
+      "East",
+      "Kemari",
+      "South",
+      "West"
+    ],
+    "area_name": [
+      "Abdullah Gabool Goth",
+      "Business & Professional Co operative Housing Society",
+      "Clifton",
+      "Defence Phase V",
+      "Dhani Khuda Baksh Goth",
+      "Diamond Society",
+      "Gosh e Aafiyat Bunglows (NN Block Q)",
+      "Gulshan-e-Maymar",
+      "Liyari",
+      "Liyari Basti",
+      "Machar Colony",
+      "Neelum Colony",
+      "North Nazimabad Block C",
+      "Paharganj",
+      "Salfia Society",
+      "Shahrasool Colony",
+      "Taiser Town",
+      "Yousuf Goth"
+    ],
+    "education": [
+      "Graduate",
+      "Illiteracy",
+      "Intermediate",
+      "Metric",
+      "Other",
+      "Post graduate",
+      "Primary",
+      "Secondary"
+    ],
+    "house_type": [
+      "Apartment",
+      "Double Storey house",
+      "One unit banglow",
+      "Other",
+      "Portion setup",
+      "Single Storey House"
+    ],
+    "entitlement": [
+      "Owner",
+      "Rented"
+    ],
+    "fixed_timing": [
+      "No",
+      "Not_Applicable",
+      "Yes"
+    ]
+  },
+  "numeric_columns": [
+    "household_members",
+    "house_size",
+    "rent",
+    "supply_days",
+    "income_rank",
+    "expenditure_rank"
+  ],
+  "binary_columns_0_or_1": [
+    "has_piped",
+    "has_underground",
+    "has_overhead"
+  ],
+  "missing_allowed_in": [
+    "house_size",
+    "rent"
+  ],
+  "target_meaning": "predict_proba(...)[:,1] = probability the household reported water scarcity (target=1)",
+  "built_with": {
+    "scikit_learn": "1.6.1",
+    "pandas": "2.2.3"
+  }
+}

@@ -1,0 +1,5 @@
+model,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std,recall_class0_mean,recall_class0_std
+"RF untuned, class_weight=None",0.864,0.0376,0.8969,0.0235,0.9225,0.0405,0.9091,0.0262,0.9049,0.0472,0.6974,0.0714
+"RF untuned, class_weight=balanced",0.8707,0.0334,0.9001,0.031,0.9297,0.0367,0.914,0.0224,0.8974,0.0484,0.7026,0.1008
+"RF tuned,   class_weight=None",0.876,0.0395,0.9014,0.0259,0.9351,0.0408,0.9175,0.0267,0.9142,0.0461,0.7077,0.0804
+"RF tuned,   class_weight=balanced",0.86,0.0384,0.9093,0.0202,0.9009,0.0487,0.9044,0.0287,0.9089,0.0464,0.7436,0.0607

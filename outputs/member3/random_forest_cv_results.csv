@@ -1,0 +1,5 @@
+model,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std
+Dummy (most_frequent),0.74,0.0,0.74,0.0,1.0,0.0,0.8506,0.0,0.5,0.0
+Logistic Regression,0.8453,0.0225,0.8879,0.0184,0.9063,0.0389,0.8963,0.0171,0.8934,0.0396
+"Decision Tree (depth=3, balanced)",0.8413,0.0351,0.9485,0.0174,0.8306,0.0412,0.8852,0.0277,0.8847,0.0464
+Random Forest (baseline),0.864,0.0376,0.8969,0.0235,0.9225,0.0405,0.9091,0.0262,0.9049,0.0472

@@ -1,0 +1,19 @@
+model,metric,14_features,15_features,change
+Logistic Regression,test_f1,0.9296,0.9362,0.0066
+Logistic Regression,test_recall,0.9496,0.9496,0.0
+Logistic Regression,test_precision,0.9103,0.9231,0.0128
+Logistic Regression,test_accuracy,0.8936,0.9043,0.0107
+Logistic Regression,test_roc_auc,0.9145,0.9201,0.0056
+Logistic Regression,cv_f1_mean,0.8963,0.9066,0.0103
+"Decision Tree (depth=3, balanced)",test_f1,0.9,0.9,0.0
+"Decision Tree (depth=3, balanced)",test_recall,0.8417,0.8417,0.0
+"Decision Tree (depth=3, balanced)",test_precision,0.9669,0.9669,0.0
+"Decision Tree (depth=3, balanced)",test_accuracy,0.8617,0.8617,0.0
+"Decision Tree (depth=3, balanced)",test_roc_auc,0.9209,0.9109,-0.01
+"Decision Tree (depth=3, balanced)",cv_f1_mean,0.8852,0.8836,-0.0016
+Random Forest (tuned),test_f1,0.9181,0.9199,0.0018
+Random Forest (tuned),test_recall,0.9281,0.9496,0.0215
+Random Forest (tuned),test_precision,0.9085,0.8919,-0.0166
+Random Forest (tuned),test_accuracy,0.8777,0.8777,0.0
+Random Forest (tuned),test_roc_auc,0.9352,0.9362,0.001
+Random Forest (tuned),cv_f1_mean,0.9175,0.9216,0.0041

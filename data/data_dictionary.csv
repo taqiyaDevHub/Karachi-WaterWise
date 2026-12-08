@@ -1,0 +1,19 @@
+Column,Meaning,Used_In
+target,"1 = household reported water scarcity (Q41), 0 = no",Target
+household_members,Number of people in the household,Classifier
+house_size,Size of the housing unit (sq. ft.),Classifier
+district,District of Karachi,Classifier
+area_name,Neighbourhood name from the survey 'Area Name' column (spacing/case tidied),Classifier
+education,Education of respondent,Classifier
+house_type,Type of house,Classifier
+entitlement,Owner or Rented,Classifier
+rent,Rent in PKR. N/R for owners changed to 0,Classifier
+income_rank,"Income band rank (1 = lowest, 9 = highest)",Classifier
+expenditure_rank,"Expenditure band rank (1 = lowest, 9 = highest)",Classifier
+has_piped,1 = has KW&SB piped connection,Classifier
+supply_days,Days per month piped water comes. N/R (no connection) changed to 0,Classifier
+fixed_timing,Is there a fixed supply time. N/R changed to Not_Applicable,Classifier
+has_underground,1 = underground tank (made from storage column),Classifier
+has_overhead,1 = overhead tank (made from storage column),Classifier
+uses_tanker,1 = buys tanker water (made from N/R in tanker question),Segmentation only (leakage)
+tanker_expense,PKR per month on tanker water. N/R for non-users changed to 0,Segmentation only (leakage)

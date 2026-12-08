@@ -1,0 +1,54 @@
+{
+  "column_order": [
+    "household_members",
+    "area",
+    "district",
+    "education",
+    "house_type",
+    "entitlement",
+    "rent",
+    "income_rank",
+    "expenditure_rank",
+    "has_piped",
+    "supply_days",
+    "fixed_timing",
+    "has_underground",
+    "has_overhead"
+  ],
+  "allowed_values": {
+    "district": [
+      "Central",
+      "East",
+      "Kemari",
+      "South",
+      "West"
+    ],
+    "education": [
+      "Graduate",
+      "Illiteracy",
+      "Intermediate",
+      "Metric",
+      "Other",
+      "Post graduate",
+      "Primary",
+      "Secondary"
+    ],
+    "house_type": [
+      "Apartment",
+      "Double Storey house",
+      "One unit banglow",
+      "Other",
+      "Portion setup",
+      "Single Storey House"
+    ],
+    "entitlement": [
+      "Owner",
+      "Rented"
+    ],
+    "fixed_timing": [
+      "No",
+      "Not_Applicable",
+      "Yes"
+    ]
+  }
+}

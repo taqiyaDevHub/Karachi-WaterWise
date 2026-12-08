@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,roc_auc
+"Random Forest (tuned, class_weight=None)",0.8777,0.9085,0.9281,0.9181,0.9352
