@@ -1,3 +1,4 @@
+
 # Karachi WaterWise 💧
 
 **Household Water Scarcity Prediction**
@@ -65,28 +66,39 @@ Karachi-WaterWise/
 ├── data/
 ├── models/
 ├── outputs/
+├── demo/
+│   └── Karachi WaterWise Demo Video.mp4
 ├── presentation/
 │   └── Karachi WaterWise Presentation.pptx
+├── report/
+│   └── Karachi WaterWise Project Report.pdf
 ├── tests/
 ├── tools/
 └── utils/
 ```
 
-- `data/` — survey datasets, split indices and data dictionary.
-- `models/` — saved machine learning pipelines and model metadata.
-- `outputs/` — evaluation metrics, visualizations and analysis results.
-- `presentation/` — project presentation.
-- `tests/` — basic project smoke checks.
-- `tools/` — supporting data/model preparation scripts.
-- `utils/` — schema, validation, prediction and model-loading modules.
+- `app.py` — Main Streamlit application.
+- `data/` — Survey datasets, split indices and data dictionary.
+- `models/` — Saved machine learning pipelines and model metadata.
+- `outputs/` — Evaluation metrics, visualizations and analysis results.
+- `demo/` — Project demonstration video.
+- `presentation/` — Project presentation slides.
+- `report/` — Detailed project report.
+- `tests/` — Basic project smoke checks.
+- `tools/` — Supporting data/model preparation scripts.
+- `utils/` — Schema, validation, prediction and model-loading modules.
 
-## 📽️ Project Presentation
+## 📄 Project Report
 
-[View the Karachi WaterWise Presentation](presentation/Karachi%20WaterWise%20Presentation.pptx)
+[View Karachi WaterWise Project Report](report/Karachi%20WaterWise%20Project%20Report.pdf)
 
 ## 🎬 Demo Video
 
-The project demo video will be added here when it is available.
+[Watch Karachi WaterWise Project Demo](demo/Karachi%20WaterWise%20Demo%20Video.mp4)
+
+## 📽️ Project Presentation
+
+[View Karachi WaterWise Presentation](presentation/Karachi%20WaterWise%20Presentation.pptx)
 
 ## ⚙️ Installation and Setup
 
